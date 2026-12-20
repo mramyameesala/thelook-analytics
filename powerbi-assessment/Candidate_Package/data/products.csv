@@ -1,0 +1,121 @@
+﻿ProductID,ProductName,Category,Subcategory,BrandTier,ListPriceUSD,StandardCostUSD
+P0001,Skin Care Item 001,Personal Care,Skin Care,Core,54.76,25.74
+P0002,Hair Care Item 002,Personal Care,Hair Care,Premium,48.84,23.44
+P0003,Oral Care Item 003,Personal Care,Oral Care,Value,28.74,18.97
+P0004,Skin Care Item 004,Personal Care,Skin Care,Core,50.58,30.35
+P0005,Hair Care Item 005,Personal Care,Hair Care,Premium,23.53,15.06
+P0006,Oral Care Item 006,Personal Care,Oral Care,Value,54.59,22.93
+P0007,Skin Care Item 007,Personal Care,Skin Care,Core,54.38,28.28
+P0008,Hair Care Item 008,Personal Care,Hair Care,Premium,49.40,21.24
+P0009,Oral Care Item 009,Personal Care,Oral Care,Value,64.61,39.41
+P0010,Skin Care Item 010,Personal Care,Skin Care,Core,24.24,12.85
+P0011,Hair Care Item 011,Personal Care,Hair Care,Premium,65.67,47.28
+P0012,Oral Care Item 012,Personal Care,Oral Care,Value,49.81,28.89
+P0013,Skin Care Item 013,Personal Care,Skin Care,Core,23.75,12.35
+P0014,Hair Care Item 014,Personal Care,Hair Care,Premium,44.77,20.59
+P0015,Oral Care Item 015,Personal Care,Oral Care,Value,25.27,12.38
+P0016,Skin Care Item 016,Personal Care,Skin Care,Core,64.24,35.97
+P0017,Hair Care Item 017,Personal Care,Hair Care,Premium,23.62,11.81
+P0018,Oral Care Item 018,Personal Care,Oral Care,Value,7.15,3.15
+P0019,Skin Care Item 019,Personal Care,Skin Care,Core,25.59,18.68
+P0020,Hair Care Item 020,Personal Care,Hair Care,Premium,10.70,5.78
+P0021,Oral Care Item 021,Personal Care,Oral Care,Value,9.44,4.72
+P0022,Skin Care Item 022,Personal Care,Skin Care,Core,26.04,11.46
+P0023,Hair Care Item 023,Personal Care,Hair Care,Premium,35.10,20.36
+P0024,Oral Care Item 024,Personal Care,Oral Care,Value,21.54,13.35
+P0025,Vitamins Item 025,Wellness,Vitamins,Core,17.57,12.47
+P0026,Fitness Item 026,Wellness,Fitness,Premium,69.40,29.15
+P0027,First Aid Item 027,Wellness,First Aid,Value,50.14,35.10
+P0028,Vitamins Item 028,Wellness,Vitamins,Core,64.47,36.75
+P0029,Fitness Item 029,Wellness,Fitness,Premium,68.62,48.03
+P0030,First Aid Item 030,Wellness,First Aid,Value,12.88,6.31
+P0031,Vitamins Item 031,Wellness,Vitamins,Core,29.78,14.59
+P0032,Fitness Item 032,Wellness,Fitness,Premium,19.48,13.83
+P0033,First Aid Item 033,Wellness,First Aid,Value,27.66,16.87
+P0034,Vitamins Item 034,Wellness,Vitamins,Core,43.25,18.60
+P0035,Fitness Item 035,Wellness,Fitness,Premium,23.71,16.36
+P0036,First Aid Item 036,Wellness,First Aid,Value,16.35,10.46
+P0037,Vitamins Item 037,Wellness,Vitamins,Core,37.52,19.51
+P0038,Fitness Item 038,Wellness,Fitness,Premium,34.31,16.47
+P0039,First Aid Item 039,Wellness,First Aid,Value,48.83,25.39
+P0040,Vitamins Item 040,Wellness,Vitamins,Core,34.03,17.36
+P0041,Fitness Item 041,Wellness,Fitness,Premium,8.10,4.21
+P0042,First Aid Item 042,Wellness,First Aid,Value,24.96,13.48
+P0043,Vitamins Item 043,Wellness,Vitamins,Core,64.72,27.83
+P0044,Fitness Item 044,Wellness,Fitness,Premium,34.60,14.88
+P0045,First Aid Item 045,Wellness,First Aid,Value,15.95,11.32
+P0046,Vitamins Item 046,Wellness,Vitamins,Core,12.72,6.74
+P0047,Fitness Item 047,Wellness,Fitness,Premium,57.54,42.58
+P0048,First Aid Item 048,Wellness,First Aid,Value,30.07,14.73
+P0049,Cleaning Item 049,Household,Cleaning,Core,66.60,40.63
+P0050,Laundry Item 050,Household,Laundry,Premium,41.11,23.43
+P0051,Kitchen Item 051,Household,Kitchen,Value,28.31,16.99
+P0052,Cleaning Item 052,Household,Cleaning,Core,62.29,44.85
+P0053,Laundry Item 053,Household,Laundry,Premium,65.05,44.88
+P0054,Kitchen Item 054,Household,Kitchen,Value,58.79,25.87
+P0055,Cleaning Item 055,Household,Cleaning,Core,61.18,42.83
+P0056,Laundry Item 056,Household,Laundry,Premium,35.70,15.71
+P0057,Kitchen Item 057,Household,Kitchen,Value,30.28,21.80
+P0058,Cleaning Item 058,Household,Cleaning,Core,49.78,34.85
+P0059,Laundry Item 059,Household,Laundry,Premium,11.89,5.47
+P0060,Kitchen Item 060,Household,Kitchen,Value,44.17,22.97
+P0061,Cleaning Item 061,Household,Cleaning,Core,14.82,10.52
+P0062,Laundry Item 062,Household,Laundry,Premium,11.11,6.22
+P0063,Kitchen Item 063,Household,Kitchen,Value,34.13,16.72
+P0064,Cleaning Item 064,Household,Cleaning,Core,16.25,8.78
+P0065,Laundry Item 065,Household,Laundry,Premium,35.74,15.73
+P0066,Kitchen Item 066,Household,Kitchen,Value,59.81,27.51
+P0067,Cleaning Item 067,Household,Cleaning,Core,52.51,28.88
+P0068,Laundry Item 068,Household,Laundry,Premium,40.33,23.39
+P0069,Kitchen Item 069,Household,Kitchen,Value,32.59,18.58
+P0070,Cleaning Item 070,Household,Cleaning,Core,62.97,45.34
+P0071,Laundry Item 071,Household,Laundry,Premium,40.73,17.51
+P0072,Kitchen Item 072,Household,Kitchen,Value,51.58,35.59
+P0073,Snacks Item 073,Convenience,Snacks,Core,5.08,3.25
+P0074,Beverages Item 074,Convenience,Beverages,Premium,32.94,20.09
+P0075,Travel Essentials Item 075,Convenience,Travel Essentials,Value,26.39,15.83
+P0076,Snacks Item 076,Convenience,Snacks,Core,16.03,10.90
+P0077,Beverages Item 077,Convenience,Beverages,Premium,12.84,7.32
+P0078,Travel Essentials Item 078,Convenience,Travel Essentials,Value,56.92,27.32
+P0079,Snacks Item 079,Convenience,Snacks,Core,53.96,38.85
+P0080,Beverages Item 080,Convenience,Beverages,Premium,5.04,3.18
+P0081,Travel Essentials Item 081,Convenience,Travel Essentials,Value,55.24,25.96
+P0082,Snacks Item 082,Convenience,Snacks,Core,15.36,10.44
+P0083,Beverages Item 083,Convenience,Beverages,Premium,55.96,31.90
+P0084,Travel Essentials Item 084,Convenience,Travel Essentials,Value,12.72,7.89
+P0085,Snacks Item 085,Convenience,Snacks,Core,46.43,20.43
+P0086,Beverages Item 086,Convenience,Beverages,Premium,55.83,30.71
+P0087,Travel Essentials Item 087,Convenience,Travel Essentials,Value,12.50,5.88
+P0088,Snacks Item 088,Convenience,Snacks,Core,26.04,15.88
+P0089,Beverages Item 089,Convenience,Beverages,Premium,11.73,8.56
+P0090,Travel Essentials Item 090,Convenience,Travel Essentials,Value,22.70,9.76
+P0091,Snacks Item 091,Convenience,Snacks,Core,21.47,10.52
+P0092,Beverages Item 092,Convenience,Beverages,Premium,11.64,7.22
+P0093,Travel Essentials Item 093,Convenience,Travel Essentials,Value,69.62,40.38
+P0094,Snacks Item 094,Convenience,Snacks,Core,30.88,13.28
+P0095,Beverages Item 095,Convenience,Beverages,Premium,45.62,19.62
+P0096,Travel Essentials Item 096,Convenience,Travel Essentials,Value,64.98,30.54
+P0097,Cosmetics Item 097,Beauty,Cosmetics,Core,30.40,21.58
+P0098,Fragrance Item 098,Beauty,Fragrance,Premium,64.50,43.86
+P0099,Accessories Item 099,Beauty,Accessories,Value,29.89,14.35
+P0100,Cosmetics Item 100,Beauty,Cosmetics,Core,65.63,32.16
+P0101,Fragrance Item 101,Beauty,Fragrance,Premium,61.09,40.32
+P0102,Accessories Item 102,Beauty,Accessories,Value,57.28,26.92
+P0103,Cosmetics Item 103,Beauty,Cosmetics,Core,52.38,29.86
+P0104,Fragrance Item 104,Beauty,Fragrance,Premium,54.23,25.49
+P0105,Accessories Item 105,Beauty,Accessories,Value,59.36,26.71
+P0106,Cosmetics Item 106,Beauty,Cosmetics,Core,64.07,35.88
+P0107,Fragrance Item 107,Beauty,Fragrance,Premium,17.85,9.82
+P0108,Accessories Item 108,Beauty,Accessories,Value,35.22,16.20
+P0109,Cosmetics Item 109,Beauty,Cosmetics,Core,22.63,15.84
+P0110,Fragrance Item 110,Beauty,Fragrance,Premium,66.17,32.42
+P0111,Accessories Item 111,Beauty,Accessories,Value,38.12,20.20
+P0112,Cosmetics Item 112,Beauty,Cosmetics,Core,19.37,11.82
+P0113,Fragrance Item 113,Beauty,Fragrance,Premium,47.08,23.07
+P0114,Accessories Item 114,Beauty,Accessories,Value,29.88,21.81
+P0115,Cosmetics Item 115,Beauty,Cosmetics,Core,40.52,21.48
+P0116,Fragrance Item 116,Beauty,Fragrance,Premium,31.08,18.03
+P0117,Accessories Item 117,Beauty,Accessories,Value,65.86,39.52
+P0118,Cosmetics Item 118,Beauty,Cosmetics,Core,43.35,20.37
+P0119,Fragrance Item 119,Beauty,Fragrance,Premium,55.46,23.29
+P0120,Accessories Item 120,Beauty,Accessories,Value,12.99,9.48

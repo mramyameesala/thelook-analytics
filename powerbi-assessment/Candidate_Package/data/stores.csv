@@ -1,0 +1,25 @@
+﻿StoreID,StoreName,Region,City,State,StoreType,DefaultChannel
+S001,Chicago 01,Central,Chicago,IL,Physical,Store
+S002,Milwaukee 02,Central,Milwaukee,WI,Physical,Store
+S003,Indianapolis 03,Central,Indianapolis,IN,Physical,Store
+S004,Detroit 04,Central,Detroit,MI,Physical,Store
+S005,Minneapolis 05,Central,Minneapolis,MN,Physical,Store
+S006,Central Digital Hub,Central,,,Virtual,Online
+S007,Boston 01,East,Boston,MA,Physical,Store
+S008,New York 02,East,New York,NY,Physical,Store
+S009,Philadelphia 03,East,Philadelphia,PA,Physical,Store
+S010,Newark 04,East,Newark,NJ,Physical,Store
+S011,Baltimore 05,East,Baltimore,MD,Physical,Store
+S012,East Digital Hub,East,,,Virtual,Online
+S013,Atlanta 01,South,Atlanta,GA,Physical,Store
+S014,Dallas 02,South,Dallas,TX,Physical,Store
+S015,Houston 03,South,Houston,TX,Physical,Store
+S016,Charlotte 04,South,Charlotte,NC,Physical,Store
+S017,Miami 05,South,Miami,FL,Physical,Store
+S018,South Digital Hub,South,,,Virtual,Online
+S019,Los Angeles 01,West,Los Angeles,CA,Physical,Store
+S020,Seattle 02,West,Seattle,WA,Physical,Store
+S021,Phoenix 03,West,Phoenix,AZ,Physical,Store
+S022,Denver 04,West,Denver,CO,Physical,Store
+S023,Portland 05,West,Portland,OR,Physical,Store
+S024,West Digital Hub,West,,,Virtual,Online
